@@ -4,12 +4,14 @@ Welcome to the jpeg4py wiki!
 
 ## OS X
 **Install libjpeg-turbo**
-Download the DMG from `https://sourceforge.net/projects/libjpeg-turbo/files` and install
+Download the DMG from [Sourceforge](https://sourceforge.net/projects/libjpeg-turbo/files) and install
 
 **Install jpeg4py**
+
     pip install jpeg4py
 
 **Usage**
+
     import jpeg4py
     jpeg4py.initialize(("/opt/libjpeg-turbo/lib64/libturbojpeg.0.dylib", ))
 
